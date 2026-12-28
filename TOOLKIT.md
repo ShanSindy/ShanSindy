@@ -1,34 +1,29 @@
-# Developer toolkit
+# Toolkit
 
 [Back to profile](README.md)
 
-Checked on 28 December 2026 against my repositories, local configuration and session history. These tools belong to their maintainers. Using one is not a contribution to it, and I have not contributed code to any project listed here.
+## How I use AI agents
 
-## In regular use
+I choose the problem, set the limits and answer for the result. ChatGPT helps with planning and technical review. Claude Code does much of the implementation, testing and documentation. In some repositories it also handles routine review and merges, under written rules.
 
-| Tool | What I use it for | Maintainer and source |
+- **Subagents** do research, separate reviews and sometimes scoped implementation.
+- **Skills** guide planning, test-driven development, debugging and interface design.
+- **Data** in the projects is synthetic. No patient or employer data goes into them.
+
+Tests and AI review are not an independent human review, and my projects have not had one.
+
+## Tools
+
+Tools I use or have tried. I have not contributed code to any of them. Checked 28 December 2026.
+
+| Use | Tool | Source |
 |---|---|---|
-| Claude Code | Implementation, tests, documentation and verification | Anthropic, [anthropics/claude-code](https://github.com/anthropics/claude-code) (proprietary terms) |
-| ChatGPT | Architecture planning and technical review | OpenAI (hosted product) |
-| VS Code | Editor, with the Claude Code and Python extensions | Microsoft, [microsoft/vscode](https://github.com/microsoft/vscode) |
-| GitHub CLI | Pull requests and CI results from the terminal | GitHub, [cli/cli](https://github.com/cli/cli) |
-| Ollama | Local models for the optional PharmaCortex assistant | [ollama/ollama](https://github.com/ollama/ollama) |
-| Superpowers | Skills for planning, test-driven development, debugging and review | Jesse Vincent and contributors, [obra/superpowers](https://github.com/obra/superpowers) |
-| UI UX Pro Max | Design and accessibility guidance for interface work | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-
-## Installed or tried, not part of routine work
-
-| Tool | Status | Maintainer and source |
-|---|---|---|
-| Model Context Protocol (MCP) | Limited use. PharmaCortex has one MCP server configured (Ruflo, below), and it does not start automatically | [modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) |
-| Ruflo | Tried as a coordination layer for agents; not used for routine development | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) |
-| Claude Code Setup | Plugin installed; run once as a trial | Anthropic, [claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) |
-
-## Looked at, not installed
-
-| Tool | What it is | Maintainer and source |
-|---|---|---|
-| Ponytail | Instructions that push coding agents toward minimal code | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
-| Unslop | A skill for removing formulaic AI writing | [jlwin/unslop_ai](https://github.com/jlwin/unslop_ai) |
-| Elephant-Goldfish | Spec design with fresh-context reviewers | Google, [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
-| Agent Reach | Gives agents read and search access to web platforms | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) |
+| Regular | Claude Code | [anthropics/claude-code](https://github.com/anthropics/claude-code) |
+| Regular | ChatGPT | [OpenAI](https://chatgpt.com) |
+| Regular | VS Code | [microsoft/vscode](https://github.com/microsoft/vscode) |
+| Regular | GitHub CLI | [cli/cli](https://github.com/cli/cli) |
+| Regular | Superpowers | [obra/superpowers](https://github.com/obra/superpowers) |
+| Regular | UI UX Pro Max | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| Optional | Ollama, for the PharmaCortex assistant | [ollama/ollama](https://github.com/ollama/ollama) |
+| Tried | Ruflo, through MCP and its command line | [ruvnet/ruflo](https://github.com/ruvnet/ruflo), [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol) |
+| Tried | Claude Code Setup | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) |
