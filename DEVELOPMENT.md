@@ -12,11 +12,11 @@ I use AI tools for a large share of the engineering in my projects. This page sa
 
 ## The loop
 
-```mermaid
-flowchart LR
-  A[Scope a change] --> B[Branch] --> C[Test and implement] --> D[Verify locally] --> E[Pull request] --> F[CI and, for some changes, agent review] --> G[Merge]
-  F -. problems found .-> C
-```
+1. Scope the change and create a branch.
+2. Write tests and implement.
+3. Verify locally and open a pull request.
+4. Run CI and, for some changes, a separate agent review.
+5. Fix what they find, then merge.
 
 ## Agents and skills
 

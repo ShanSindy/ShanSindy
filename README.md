@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-narrow.svg">
   <img src="assets/banner-wide.svg" width="100%" alt="Shan Sindy. Software, data and healthcare technology. Nashville, Tennessee. An illustrated city skyline with an arched bridge and a small network of connected systems.">
 </picture>
+</p>
 
 I build backend services, data pipelines and healthcare software with Python, TypeScript and PostgreSQL. I like practical problems where the records have to stay right: a message that arrives twice, a file with bad rows, a recommendation that a person should check before acting on it.
 
