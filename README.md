@@ -28,11 +28,11 @@ The first three run on synthetic data and are not production systems.
 
 ## Toolkit
 
-**Daily** · [Claude Code](https://github.com/anthropics/claude-code), [ChatGPT](https://chatgpt.com), [VS Code](https://github.com/microsoft/vscode), [GitHub CLI](https://github.com/cli/cli)<br>
+**Regular** · [Claude Code](https://github.com/anthropics/claude-code), [ChatGPT](https://chatgpt.com), [VS Code](https://github.com/microsoft/vscode), [GitHub CLI](https://github.com/cli/cli)<br>
 **Agent skills** · [Superpowers](https://github.com/obra/superpowers), [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>
 **Local models** · [Ollama](https://github.com/ollama/ollama)
 
-AI agents write much of my code; tests, CI and review check it. [How I use them](TOOLKIT.md)
+AI agents write much of my code; tests, CI and AI review check it. [How I use them](TOOLKIT.md)
 
 ## Contributions
 
